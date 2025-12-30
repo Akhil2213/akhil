@@ -1,0 +1,21 @@
+class Demo:
+    def __init__(self, a, b):
+         self.a = a
+         self.b = b
+    def add(self):
+         return self.a + self.b
+    def sub(self):
+         return self.a - self.b
+    def mul(self):
+         return self.a * self.b
+    def div(self):
+         return self.a // self.b    
+from newpython.python2 import Demo
+a = int(input("enter a number:\n"))
+b = int(input("enter a number:\n"))
+d = Demo(a, b)
+print("the sum is", d.add())
+print("subtraction:", d.sub())
+print("multiplication:", d.mul())
+print("division:", d.div())
+
